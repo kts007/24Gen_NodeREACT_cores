@@ -1,0 +1,14 @@
+{
+  "name": "express-2025",
+  "version": "1.0.0",
+  "description": "Express backend with CORS enabled",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
